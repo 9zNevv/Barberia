@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Servicios | Barbería CUT & FLOW</title>
+    <title>Agendar Cita | Barbería CUT & FLOW</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -14,45 +14,93 @@
             </div>
             <span class="marca-texto">CUT & FLOW</span>
         </div>
-
         <nav class="menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
-            <a href="Servicios.html" aria-current="page">Servicios</a>
+            <a href="Servicios.html">Servicios</a>
             <a href="Galeria.html">Galería</a>
             <a href="Barberos.html">Barberos</a>
-            <a href="Contacto.html">Contacto</a>
         </nav>
-
-        <a href="Cita.html" class="btn-header">Agendar cita</a>
+        <a href="Cita.html" class="btn-header" aria-current="page">Agendar cita</a>
     </header>
-
     <main>
-        <section>
-            <h1>Servicios</h1>
-            <p>Aquí irá el contenido de esta sección.</p>
+        <section class="contacto">
+            <h1>Agendar Cita</h1>
+            <p>Completa los datos para reservar tu turno en Chancay.</p>
+            <div class="contacto-caja">
+                <address>
+                    <strong>Horario:</strong> Lun - Sáb, 10:00 AM - 8:00 PM<br><br>
+                    <strong>Dirección:</strong> Calle Lopez de Zuñiga N°200,<br>
+                     Chancay<br><br>
+                    <strong>Teléfono:</strong> <a href="#">+51 982 386 889</a>
+                </address>
+                <form id="form-cita">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" placeholder="999 888 777" required>
+                    <label for="barbero">Barbero</label>
+                    <select id="barbero" required>
+                        <option value="" disabled selected>Elige un barbero</option>
+                        <option value="Jaimito">Jaimito</option>
+                        <option value="Juan">Juan</option>
+                        <option value="Nestor">Nestor</option>
+                    </select>
+                    <label for="servicio">Servicio</label>
+                    <select id="servicio" required>
+                        <option value="" disabled selected>Elige un servicio</option>
+                        <option>Fade (Degradado)</option>
+                        <option>Crop Top</option>
+                        <option>Pompadour</option>
+                        <option>Arreglo de Barba</option>
+                        <option>Perfilado de Barba</option>
+                        <option>Afeitado + Mascarilla</option>
+                        <option>Lavado + Peinado</option>
+                        <option>Hidratación Capilar</option>
+                        <option>Limpieza Facial</option>
+                        <option>Tinte</option>
+                        <option>Mechas (Iluminaciones)</option>
+                        <option>Ondulado Permanente</option>
+                    </select>
+                    <div class="fila-doble">
+                        <div>
+                            <label for="fecha">Fecha</label>
+                            <input type="date" id="fecha" required>
+                        </div>
+                        <div>
+                            <label for="hora">Hora</label>
+                            <input type="time" id="hora" required>
+                        </div>
+                    </div>
+
+                    <button type="submit">Agendar</button>
+                </form>
+                <div class="resumen-cita">
+                    <h2>Citas Agendadas</h2>
+                    <p id="texto-inicial">Aún no has agendado ninguna cita.</p>
+                    <div id="lista-citas"></div>
+                </div>
+            </div>
         </section>
     </main>
-
     <footer class="footer">
         <div class="top">
             <div>
                 <h2>CUT <span>&</span> FLOW</h2>
                 <p>Barbería clásica y estilo urbano.</p>
             </div>
-
             <nav aria-label="Enlaces rápidos del pie de página">
                 <a href="index.html">Inicio</a>
                 <a href="Servicios.html">Servicios</a>
                 <a href="Barberos.html">Barberos</a>
                 <a href="Cita.html" class="cta">Reservar</a>
             </nav>
-
             <address>
-                Lun - Sáb: 9:00 AM - 8:00 PM<br>
-                Av. Principal 123, Chancay<br>
-                <a href="#">+51 999 888 777</a>
+                Lun - Sáb: 10:00 AM - 8:00 PM<br>
+                Calle Lopez de Zuñiga N°200, Chancay<br>
+                <a href="#">+51 982 386 889</a>
             </address>
         </div>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
