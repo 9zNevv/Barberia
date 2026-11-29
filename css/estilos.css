@@ -27,9 +27,10 @@
     }
 
     .icono-logo .img {
-        height: 44px;
-        width: auto;
-        display: block;
+    height: 60px;
+    width: auto;
+    display: block;
+    border-radius: 50%;
     }
 
     .marca-texto {
