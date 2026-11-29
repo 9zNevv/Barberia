@@ -1,6 +1,3 @@
-function Enviar() {
-    alert("Mensaje Enviado")
-}
 const corte=['barberia1.png','barberia2.png','barberia3.png','barberia4.png','barberia5.png']
 let indice=0
 
